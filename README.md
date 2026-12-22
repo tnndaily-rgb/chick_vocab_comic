@@ -21,12 +21,8 @@
 ### 1. 本機直接開啟
 雙擊 `index.html`（建議使用 Chrome / Safari / Edge 以獲得最佳 `speechSynthesis` 英文語音朗讀效果）。
 
-### 2. 部署成公開網址
-- **Netlify Drop**：直接將本資料夾（或單獨的 `index.html`）拖曳上傳即可取得網址。
-- **GitHub Pages**：上傳到 GitHub Repository 後，於 Settings → Pages 選擇對應分支即可上線。
-- **Firebase Hosting**：將 `index.html` 放進 `public/` 目錄後執行 `firebase deploy`。
 
-### 3. 執行 Python 腳本（合併或批次補齊漫畫對話）
+### 2. 執行 Python 腳本（合併或批次補齊漫畫對話）
 僅使用 Python 3 標準函式庫，無需額外安裝套件。若要使用 `--enrich-gemini` 自動產生偏義與黃色小雞對話，請先設定環境變數 `GEMINI_API_KEY`：
 
 ```bash
